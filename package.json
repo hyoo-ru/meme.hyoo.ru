@@ -1,6 +1,6 @@
 {
   "name": "hyoo_meme",
-  "version": "0.0.1",
+  "version": "0.0.20261221162750",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$hyoo_meme",
     "$hyoo",
@@ -219,9 +223,5 @@
     "$mol_dom_serialize",
     "$mol_offline_install",
     "$mol_offline"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }

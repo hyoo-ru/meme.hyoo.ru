@@ -1,6 +1,6 @@
 {
   "name": "hyoo_meme",
-  "version": "0.0.20261221162750",
+  "version": "0.0.20261222144308",
   "exports": {
     "node": {
       "import": "./node.mjs",
